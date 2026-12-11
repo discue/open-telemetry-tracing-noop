@@ -2,6 +2,24 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [0.3.2](https://github.com/discue/open-telemetry-tracing-noop/compare/open-telemetry-tracing-noop-v0.3.1...open-telemetry-tracing-noop-v0.3.2) (2026-12-11)
+
+
+### Miscellaneous Chores
+
+* **deps-dev:** bump eslint from 10.12.0 to 10.13.0 ([eee90c6](https://github.com/discue/open-telemetry-tracing-noop/commit/eee90c69a9ce0cb57f142c25d339b5648107fd4b))
+* **deps-dev:** bump eslint from 10.12.0 to 10.13.0 ([0b1b600](https://github.com/discue/open-telemetry-tracing-noop/commit/0b1b60072b0672adfd0f6789d6c308ed1988be66))
+* **deps-dev:** bump eslint from 10.13.0 to 10.14.0 ([3b3f157](https://github.com/discue/open-telemetry-tracing-noop/commit/3b3f157917084b2a0c3010ee4c869317bd3c150f))
+* **deps-dev:** bump eslint from 10.13.0 to 10.14.0 ([06809fd](https://github.com/discue/open-telemetry-tracing-noop/commit/06809fd41328e1c8fd7d11c338a8f4afe092b63f))
+* **deps-dev:** bump eslint from 10.14.0 to 10.15.0 ([0f9d61d](https://github.com/discue/open-telemetry-tracing-noop/commit/0f9d61d8d86136c6e21f000470e3f0d13602a7fa))
+* **deps-dev:** bump eslint from 10.14.0 to 10.15.0 ([f4efd50](https://github.com/discue/open-telemetry-tracing-noop/commit/f4efd500074f6263b99da5608d51e7c1da3853d4))
+* **deps-dev:** bump eslint from 10.15.0 to 10.16.0 ([c80ba45](https://github.com/discue/open-telemetry-tracing-noop/commit/c80ba45abbf6326f665c601a811495effacb1532))
+* **deps-dev:** bump eslint from 10.15.0 to 10.16.0 ([cf9c3bf](https://github.com/discue/open-telemetry-tracing-noop/commit/cf9c3bf3bd465cd0ae21aae356b8d96f144ecd88))
+* **deps-dev:** bump globals from 17.13.0 to 17.14.0 ([ba5cc53](https://github.com/discue/open-telemetry-tracing-noop/commit/ba5cc53781b0a7ac513965c11b22aa5fa471b525))
+* **deps-dev:** bump globals from 17.13.0 to 17.14.0 ([4fedf0f](https://github.com/discue/open-telemetry-tracing-noop/commit/4fedf0f62ab810577593002209d88d2c070b410b))
+* **deps-dev:** bump globals from 17.14.0 to 17.15.0 ([303b5b8](https://github.com/discue/open-telemetry-tracing-noop/commit/303b5b81b91a4ee130976e75cd371e60f27adf79))
+* **deps-dev:** bump globals from 17.14.0 to 17.15.0 ([a0bf13b](https://github.com/discue/open-telemetry-tracing-noop/commit/a0bf13b91525b35aa0c1823c22a941a35bb2c5cb))
+
 ## [0.3.1](https://github.com/discue/open-telemetry-tracing-noop/compare/open-telemetry-tracing-noop-v0.3.0...open-telemetry-tracing-noop-v0.3.1) (2026-10-22)
 
 
